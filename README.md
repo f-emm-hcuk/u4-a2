@@ -7,7 +7,7 @@ Nuxt is a full-stack Vue framework for creating functional and fast web apps - I
 The project uses [Nuxt UI](https://ui.nuxt.com) for most of its functional UI to provide highly accessible (based on [Reka UI](https://reka-ui.com)) and nice-looking components, saving time and passively helping users.
 
 ## Omitted Features
-It doesn't store data permanently, only in memory, but you can see an example of how I'd use a SQL database in (server/utils/store.ts)[server/utils/store.ts] using Nitro's integration with unstorage.
+It doesn't store data permanently, only in memory, but you can see an example of how I'd use a SQL database in [server/utils/store.ts](server/utils/store.ts) using Nitro's integration with unstorage.
 
 This site and its API endpoints do not have authentication as it was not mentioned in the brief.
 If needed, something like Cloudflare Access could be used to limit access.
