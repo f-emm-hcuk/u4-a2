@@ -31,13 +31,16 @@ const events = computed(() =>
 	EVENTS.concat(state.type === "team" ? TEAM_EVENTS : []),
 );
 
-watch(state, (newState) => {
-	if (newState.type == "individual") {
-		newState.events = newState.events?.filter(
-			(event) => !event.includes("Team"),
-		);
-	}
-});
+watch(
+	() => state.type,
+	(newType) => {
+		if (newType == "individual") {
+			state.events = state.events?.filter(
+				(event) => !event.includes("Team"),
+			);
+		}
+	},
+);
 
 function clear() {
 	Object.assign(state, {
